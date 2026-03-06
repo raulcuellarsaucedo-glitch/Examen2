@@ -1,0 +1,153 @@
+<html>
+<head>
+<title>Formulario</title>
+
+<style>
+
+body{
+font-family:Arial;
+background-color:#f2f2f2;
+margin:0;
+}
+
+.contenedor{
+width:600px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:20px;
+box-shadow:0px 0px 10px gray;
+}
+
+.titulo{
+background-color:#e5e5e5;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+padding:10px;
+margin-bottom:20px;
+}
+
+table{
+margin:auto;
+}
+
+.barraInferior{
+background-color:#e5e5e5;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+button{
+padding:10px 20px;
+background-color:#2e86c1;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+img{
+display:block;
+margin:auto;
+margin-top:20px;
+width:120px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="titulo">
+Registro de Trabajadores
+</div>
+
+<form>
+
+<table>
+
+<tr>
+<td>RUT:</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Nombre:</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Apellido Paterno:</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Apellido Materno:</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Sexo:</td>
+<td>
+<input type="radio" name="sexo"> Masculino
+<input type="radio" name="sexo"> Femenino
+</td>
+</tr>
+
+<tr>
+<td>Nivel de Estudio:</td>
+<td>
+<input type="checkbox"> No tiene<br>
+<input type="checkbox"> Técnico<br>
+<input type="checkbox"> Universitario
+</td>
+</tr>
+
+<tr>
+<td>Ciudad de Nacimiento:</td>
+<td>
+
+<select>
+<option>Santa Cruz</option>
+<option>La Paz</option>
+<option>Cochabamba</option>
+<option>Oruro</option>
+<option>Potosí</option>
+<option>Chuquisaca</option>
+<option>Tarija</option>
+<option>Beni</option>
+<option>Pando</option>
+</select>
+
+</td>
+</tr>
+
+<tr>
+<td>Curriculum:</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td>Foto:</td>
+<td><input type="file"></td>
+</tr>
+
+</table>
+
+<img src="miFoto.jpeg">
+
+<div class="barraInferior">
+<button type="submit">Registrar Trabajador</button>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
